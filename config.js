@@ -1,12 +1,13 @@
 /*
- * Настройки для публикации на GitHub Pages.
+ * Настройки proxy для опубликованного сайта.
  *
- * GitHub Pages отдаёт только статические файлы и не может сам скачать HTML чужого сайта.
- * Чтобы анализатор работал по обычной ссылке, укажите URL внешнего proxy.
+ * Вариант для хостинга с PHP, который стабильно работает в РФ:
+ * 1. Разместите proxy.php рядом с index.html.
+ * 2. Оставьте PROXY_ENDPOINT: 'proxy.php'.
+ * 3. Открывайте сайт по обычной ссылке хостинга.
  *
- * Пример после публикации Cloudflare Worker:
- * PROXY_ENDPOINT: 'https://edu-inspector-proxy.yourname.workers.dev/proxy'
+ * GitHub Pages НЕ запускает PHP, поэтому для GitHub Pages нужен отдельный внешний proxy.
  */
 window.INSPECTOR_CONFIG = {
-  PROXY_ENDPOINT: ''
+  PROXY_ENDPOINT: 'proxy.php'
 };
